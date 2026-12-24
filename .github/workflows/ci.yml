@@ -10,6 +10,9 @@ on:
     # drift step at the end of this file.
     - cron: "0 6 * * 1"
 
+permissions:
+  contents: read
+
 # Public repo -> GitHub-hosted standard runners (free for public repos).
 # The org's self-hosted Warp runner group (warp-ubuntu-latest-*) is deliberately
 # NOT used here: it may not be authorized for this repository, and the standard
